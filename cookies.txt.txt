@@ -1,0 +1,30 @@
+# Netscape HTTP Cookie File
+# https://curl.haxx.se/rfc/cookie_spec.html
+# This is a generated file! Do not edit.
+
+claude.ai	FALSE	/	TRUE	1810092240	anthropic-device-id	cbe602a7-2cc7-4624-acc0-da83f71bfdf1
+claude.ai	FALSE	/	TRUE	1784215440	activitySessionId	6dbbb1f8-4b5d-4e9f-83e4-120f65218bce
+claude.ai	FALSE	/	TRUE	0	ion-vk	d2687011-cd1d-4241-bd68-400ed16c97d7
+.claude.ai	TRUE	/	TRUE	0	_cfuvid	XnJLUZ7GboJ7pyZpUUZu5jHX0TDcxSJcqEGU2WnQTOo-1784172212.9800906-1.0.1.1-m0XLmKkfasJGxiP5ojWrRowI13RYPXbgjN.aPRKAils
+.claude.ai	TRUE	/	TRUE	1815708252	user-sidebar-visible-on-load	true
+.claude.ai	TRUE	/	TRUE	1786591449	sessionKey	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
+.claude.ai	TRUE	/	TRUE	1786591449	sessionKeyLC	1784172250928
+.claude.ai	TRUE	/	TRUE	1786764249	routingHint	sk-ant-rh-eyJ0eXAiOiAiSldUIiwgImFsZyI6ICJFUzI1NiIsICJraWQiOiAiN0MxcWFPRnhqdWxaUjRFQnNuNk1UeUZGNWdDV2JHbFpNVDR2RklrRFFpbyJ9.eyJzdWIiOiAiYjViMzNhMjYtZTlhOC00NDYwLWIzYjUtYjA4YjgzY2NiNjYxIiwgImlhdCI6IDE3ODQxNzIyNTAsICJpc3MiOiAiY2xhdWRlLWFpLXJvdXRpbmciLCAib25ib2FyZGluZ19jb21wbGV0ZSI6IHRydWUsICJwaG9uZV92ZXJpZmllZCI6IGZhbHNlLCAiYWdlX3ZlcmlmaWVkIjogdHJ1ZSwgIm5hbWUiOiAiVHlsZXIifQ.cXOx24GgVUK9FMZFsM0YbyV-r7wxGQwubTnWj2SmwuYR-fp-8MdF7C-HjP-QeiPJz6VhPu69EC_rVfAekGsFnQ
+.claude.ai	TRUE	/	TRUE	1815708251	lastActiveOrg	6d3d67da-afe1-41c4-a5e2-239b78dd4c30
+.claude.ai	TRUE	/	TRUE	1815708477	CH-prefers-color-scheme	dark
+.claude.ai	TRUE	/	TRUE	1815711423	user-sidebar-pinned	false
+.claude.ai	TRUE	/	TRUE	1784178967	__cf_bm	tNqeiJIdMLHu1GI1kJ5BzyIvq6z9X3IzlrHUtKvpo_w-1784177166.2440844-1.0.1.1-u04aCcD5U15myyR.pw1a.fMvr3bM6HChIo4Jf8jUHsEnXMIBN6VobLvZm6OgKodIoepkruRud6zUlITHu0wF_dyqiTeYIQs2IbgVTnin.hTTK5QqR2AuOiDX1D.0GyKO
+claude.ai	FALSE	/	FALSE	1815713893	_dd_s	
+claude.ai	FALSE	/	TRUE	1810092240	anthropic-device-id	cbe602a7-2cc7-4624-acc0-da83f71bfdf1
+claude.ai	FALSE	/	TRUE	1784215440	activitySessionId	6dbbb1f8-4b5d-4e9f-83e4-120f65218bce
+claude.ai	FALSE	/	TRUE	0	ion-vk	d2687011-cd1d-4241-bd68-400ed16c97d7
+.claude.ai	TRUE	/	TRUE	0	_cfuvid	XnJLUZ7GboJ7pyZpUUZu5jHX0TDcxSJcqEGU2WnQTOo-1784172212.9800906-1.0.1.1-m0XLmKkfasJGxiP5ojWrRowI13RYPXbgjN.aPRKAils
+.claude.ai	TRUE	/	TRUE	1815708252	user-sidebar-visible-on-load	true
+.claude.ai	TRUE	/	TRUE	1786591449	sessionKey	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
+.claude.ai	TRUE	/	TRUE	1786591449	sessionKeyLC	1784172250928
+.claude.ai	TRUE	/	TRUE	1786764249	routingHint	sk-ant-rh-eyJ0eXAiOiAiSldUIiwgImFsZyI6ICJFUzI1NiIsICJraWQiOiAiN0MxcWFPRnhqdWxaUjRFQnNuNk1UeUZGNWdDV2JHbFpNVDR2RklrRFFpbyJ9.eyJzdWIiOiAiYjViMzNhMjYtZTlhOC00NDYwLWIzYjUtYjA4YjgzY2NiNjYxIiwgImlhdCI6IDE3ODQxNzIyNTAsICJpc3MiOiAiY2xhdWRlLWFpLXJvdXRpbmciLCAib25ib2FyZGluZ19jb21wbGV0ZSI6IHRydWUsICJwaG9uZV92ZXJpZmllZCI6IGZhbHNlLCAiYWdlX3ZlcmlmaWVkIjogdHJ1ZSwgIm5hbWUiOiAiVHlsZXIifQ.cXOx24GgVUK9FMZFsM0YbyV-r7wxGQwubTnWj2SmwuYR-fp-8MdF7C-HjP-QeiPJz6VhPu69EC_rVfAekGsFnQ
+.claude.ai	TRUE	/	TRUE	1815708251	lastActiveOrg	6d3d67da-afe1-41c4-a5e2-239b78dd4c30
+.claude.ai	TRUE	/	TRUE	1815708477	CH-prefers-color-scheme	dark
+.claude.ai	TRUE	/	TRUE	1815711423	user-sidebar-pinned	false
+.claude.ai	TRUE	/	TRUE	1784178967	__cf_bm	tNqeiJIdMLHu1GI1kJ5BzyIvq6z9X3IzlrHUtKvpo_w-1784177166.2440844-1.0.1.1-u04aCcD5U15myyR.pw1a.fMvr3bM6HChIo4Jf8jUHsEnXMIBN6VobLvZm6OgKodIoepkruRud6zUlITHu0wF_dyqiTeYIQs2IbgVTnin.hTTK5QqR2AuOiDX1D.0GyKO
+claude.ai	FALSE	/	FALSE	1815713893	_dd_s	
